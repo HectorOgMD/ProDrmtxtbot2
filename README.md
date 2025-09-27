@@ -51,4 +51,4 @@ stop - 🚫 Stop batch process.
 cookies - Allows any user to upload a cookies file dynamically.
 ```
 -----
-Credits: [https://t.me/+taZCy5OkoMUwNzI9]
+Credits: [https://t.me/+SPbpsBikzQY0NTE1]
